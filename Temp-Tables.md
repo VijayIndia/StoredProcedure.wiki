@@ -13,7 +13,7 @@
 | Temp table                                                    | CTE                                                   |
 |---------------------------------------------------------------|-------------------------------------------------------|
 | Used to store the result of query on temporary bases |Used to Store resultSet of Complex Subquery on a temporary basis  
-| It doesn't support Recursive calls                            |Mainly Used for Recursive calls                       
+| It doesn't support Recursive calls                            |Mainly Used for **Recursive calls** (using the same table multiple times)                      
 | Life time is limited to current session (It can be accessed from any other stored procedure within the current session)                      |Life time is limited to Current Query (Within the Current Stored Procedure)                          
 | Defined by using '#'          |Defined by using 'With' statement                                 
 | **Ex Query:** select * into #tempTable from MHA,now I can use this temp table out side of this query but with in session|;with myCTE as (select ParentLevel, ParentID, ChildID from MHA where ChildID = 1 UNION ALL select MHA.ParentLevel, MHA.ParentID, MHA.ChildID from MHA inner join myCTE on MHA.ParentID = myCTE.ChildID where MHA.ParentID <> 0)
