@@ -1,4 +1,4 @@
-Different Methods to Create Temporary Table :
+**1.Different Methods to Create Temporary Table :**
  
 **Method 1:** Create Temporary Table and then Insert into Temporary table from Select Query
 
@@ -8,6 +8,6 @@ Different Methods to Create Temporary Table :
 
 **Method 4:** Common Table Expression, Select Query (Internally insert happens)
 
-**Difference between Common Table Expression and Temp table :**
+**2.Difference between Common Table Expression and Temp table :**
 
 https://stackoverflow.com/questions/18492326/what-are-the-main-difference-between-ctes-and-temp-tables
